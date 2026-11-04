@@ -1,6 +1,7 @@
 # Developmental origins of NK cells: TCR footprints and mtDNA lineage tracing
 
 [![CI](https://github.com/Eomesodermin/Thymic_NK_development/actions/workflows/ci.yml/badge.svg)](https://github.com/Eomesodermin/Thymic_NK_development/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23950782.svg)](https://doi.org/10.5281/zenodo.23950782)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 > **Context.** This project was done as part of the **[Built with Claude: Life Sciences](https://cerebralvalley.ai/e/built-with-claude-life-sciences)** hackathon, hosted by Anthropic and the Gladstone Institutes and organised by Cerebral Valley (fully virtual, 7–13 July 2026). It was a solo entry to the Research track, built with Claude Science.

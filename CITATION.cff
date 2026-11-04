@@ -14,9 +14,12 @@ abstract: >-
   mtDNA clone calling and sharing statistics.
 repository-code: "https://github.com/Eomesodermin/Thymic_NK_development"
 license: MIT
+doi: 10.5281/zenodo.23950782
+version: 1.0.0
 keywords:
   - NK cells
   - lineage tracing
   - mtDNA
   - single-cell
   - TCR
+date-released: "2026-11-04"
