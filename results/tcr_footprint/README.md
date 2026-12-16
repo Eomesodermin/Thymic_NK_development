@@ -24,7 +24,7 @@ Corrected result (conclusion unchanged: no enrichment in CD56bright): non-produc
 `footprint_pipeline.py` keeps contigs whose Cell Ranger `chain` is TRA/TRB/TRD/TRG. Cell Ranger leaves `chain` empty for contigs without a V-gene call (checked in one library: 14 of 114 contigs, all non-productive, J present), so V-less J-only contigs are excluded by construction. All footprint rates here therefore refer to V-annotated contigs. Counting V-less contigs would raise the rates; a second-pass audit found V-less TRBJ contigs in about 25% of both bright (1015/4071) and dim (1269/5071) NK, i.e. no bright-vs-dim difference either way, but this analysis is not part of the committed scripts.
 
 ## Inputs and versions
-- Contig tables: Zenodo data record doi:10.5281/zenodo.25274520 (Cell Ranger 9.0.1, `refdata-cellranger-vdj-GRCh38-alts-ensembl-7.1.0`, `--chain TR`).
+- Contig tables: Zenodo data record doi:10.5281/zenodo.25274519 (Cell Ranger 9.0.1, `refdata-cellranger-vdj-GRCh38-alts-ensembl-7.1.0`, `--chain TR`).
 - Atlas object `tildc.h5ad` (Dominguez Conde T/ILC compartment, CellTypist labels), downloaded 2026-07-07, 1,762,461,938 bytes, sha256 `6996ccd3e63db4a936e58ff38dcfa2d5570ede7966d26a4afd747e08903ef5d4`. Believed to be CELLxGENE dataset `ae29ebd0-1973-40a4-a6af-d15a5f77a80f` (not verified; match on the sha256 first).
 - Dandelion container `sc-dandelion_latest.sif`, pulled 2026-07-07 (unpinned; signature verification was skipped at pull), sha256 `28d54131833c5faec8d63190252bacbbe255e3ce9a4b812facd2a0a3040991e6`.
 - Reproduce: `python scripts/tcr_footprint/harvest_footprint.py <dir with unpacked contig tables> results/tcr_footprint/harvest_map.json tildc.h5ad`
