@@ -14,6 +14,8 @@ evidence: relic TCR rearrangements read from single-cell VDJ data, and somatic m
 mutations used as a natural lineage barcode. The full write-up, with every analysis, result and
 limit, is in **[`report.md`](report.md)**.
 
+> **Data.** Intermediate Cell Ranger/Dandelion contig tables, the trajectory checkpoint and provenance for Stream A are archived at [doi:10.5281/zenodo.25274520](https://doi.org/10.5281/zenodo.25274520) (the code archive is the DOI in the badge above). Raw FASTQs are public at ENA.
+
 ## Hypothesis
 
 A subset of NK cells, enriched in CD56^bright, might arise through a thymic or aborted-T pathway
