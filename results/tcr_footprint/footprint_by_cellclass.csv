@@ -1,0 +1,6 @@
+cell_class,n_aligned,n_with_contig,nonprod_only,any_nonprod,any_contig_pct,nonprod_only_pct,any_nonprod_pct
+NK_bright,4071,167,16,55,4.1,0.393,1.351
+NK_dim,5071,199,27,54,3.92,0.532,1.065
+gdT,5524,2215,399,859,40.1,7.223,15.55
+CD8_T,26416,25907,759,8984,98.07,2.873,34.01
+CD4_T,44900,42131,820,14000,93.83,1.826,31.18
