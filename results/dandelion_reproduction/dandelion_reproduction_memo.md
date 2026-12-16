@@ -130,16 +130,24 @@ profiles**. (C) was moot in the QC'd object (§4).
 Because (A)/(B) hinge on what TRBJ information the NK/ILC cells actually carry, we went back to
 the **raw** contig table (pre-`check_contigs`):
 
-- NK/ILC: **389 cells with a TRB contig**; 42 non-productive-only; **all 83 non-productive TRB
-  contigs carry a V gene (0 V-less)**.
+- NK/ILC: **389 cells with a TRB contig** (`chain == 'TRB'`); 42 non-productive-only; all 83
+  non-productive TRB contigs counted this way carry a V gene. **Correction (2026-12):** this count
+  cannot see V-less contigs, because Cell Ranger leaves `chain` empty for contigs without a V-gene
+  call, so a `chain == 'TRB'` filter excludes them by construction (see the note after this list).
 - The 217 NK/ILC cells that survive into the trajectory all have a **productive** β chain
   (mostly `Single pair`), and their **TRBJ usage is dominated by the same common J genes as
   T cells** (both led by TRBJ2-7, with TRBJ1-2 / 1-1 / 2-3 / 2-1 filling the top ranks; the
   exact 2nd–4th ordering differs slightly but the distributions are not distinguishable at
   n=217).
 
-The paper's defining ILC/NK signal — *non-productive, mostly **V-gene-less** TRB* — is **absent**
-from our `cellranger vdj --chain TR` re-derivation (0 V-less non-productive TRB in either NK or T).
+> **Note on contig definition (added 2026-12, from a post-hoc audit of the archived contig tables;
+> not part of the committed scripts).** The statement originally made here, that V-less
+> non-productive TRB contigs were absent from the re-derivation, was wrong. The archived Suo
+> `all_contig_annotations.csv` tables contain 71,053 non-productive, V-less contigs with a TRBJ
+> call, and 6,487 of 7,381 NK/ILC cells with any contig carry one (only 379 have `chain == 'TRB'`).
+> The paper's defining signal, *non-productive, mostly V-gene-less TRB*, is therefore present in the
+> raw Cell Ranger output and is probably removed later, by Dandelion's contig QC or by the
+> `chain`-based filtering used here. This was not tested.
 
 ## 6. Interpretation
 
@@ -153,11 +161,11 @@ from our `cellranger vdj --chain TR` re-derivation (0 V-less non-productive TRB 
    degrade the branch beyond chance. The TRBJ feature space is not adding a rearrangement-specific
    signal here — it is close to noise.
 3. **The discrepancy is a pipeline/reference difference, not a contradiction of the biology.**
-   The paper's signal is V-gene-less non-productive TRB; our cellranger+IMGT re-alignment produces
-   **no** V-less non-productive TRB. Those contigs are either an artifact of, or specific to, the
-   authors' assembly/reference, or they are filtered by cellranger's contig calling. Either way,
-   with the footprint the paper relies on **absent from our data**, we cannot use this dataset to
-   test whether the *aborted rearrangement* drives the branch.
+   The paper's signal is V-gene-less non-productive TRB. Such contigs **are present** in our raw
+   Cell Ranger output (see the note in 5.3) but are not retained in the TRBJ feature space used for
+   the trajectory, so the difference from the paper is a pipeline/filtering difference, not
+   evidence of absence. We have not tested whether keeping them restores or changes the branch, so
+   this analysis cannot say whether the *aborted rearrangement* drives it.
 4. **Consistency with the rest of the project.** This is the same story as Workstream 1
    (Domínguez Conde): the NK TCR footprint is *rare* and does not cleanly define a subset. It is
    also consistent with Kelvin's earlier "not enough cells / no strong signal" read — the
@@ -166,9 +174,10 @@ from our `cellranger vdj --chain TR` re-derivation (0 V-less non-productive TRB 
 
 **Bottom line:** the NK/ILC-from-DN branch is reproducible in direction but statistically fragile,
 and in our independent re-alignment it is **transcriptome-adjacent rather than TCR-footprint-driven**
-— largely because the specific non-productive/V-less TRB relics the paper leans on do not appear in
-a standard cellranger `--chain TR` re-derivation. A definitive driver test needs either the
-authors' original contig assemblies or a larger, bright-enriched NK dataset.
+— but the non-productive/V-less TRB contigs the paper leans on exist in the raw Cell Ranger output
+and were not carried into the feature space (see 5.3), so this is not a clean negative. A
+definitive driver test needs the V-less contigs retained in the TRBJ feature space (re-run from the
+archived contig tables), or a larger, bright-enriched NK dataset.
 
 ## 7. Reproducibility
 
@@ -199,6 +208,7 @@ authors' original contig assemblies or a larger, bright-enriched NK dataset.
 - **The `make_nhoods` step is a verbatim reimplementation** of `pertpy.tools.Milo.make_nhoods`
   (pure-Python neighborhood sampler) to avoid pertpy's rpy2/edgeR dependency; the differential-
   abundance GLM is not used here.
-- **Reference dependence.** The central discrepancy (no V-less non-productive TRB) is a property
-  of the cellranger + IMGT GRCh38 VDJ reference vs the authors' pipeline; it is the main reason
-  the driver test is inconclusive on this dataset rather than a biological result.
+- **Contig filtering dependence.** The central discrepancy (V-less non-productive TRB contigs absent
+  from the trajectory feature space, though present in the raw output) is a property of the
+  filtering applied here vs the authors' pipeline; it is the main reason the driver test is
+  inconclusive on this dataset rather than a biological result.
