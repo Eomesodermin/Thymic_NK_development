@@ -13,4 +13,4 @@ All jobs ran `cellranger vdj --chain TR` on public ENA FASTQs (URLs are inside t
 | `cr_vdj_suo_one.sh`, `cr_vdj_suo_fix.sh`, `cr_vdj_suo_fix2.sh`, `submit_suo_all.sh`, `resubmit_suo_failed.sh`, `suo_align_batch.json` | Suo developing-immune atlas (E-MTAB-11388): 64 TCR libraries, with verified-download fixes |
 | `ddl_pp_test.sh`, `dandelion_preprocess_all.sh` | `dandelion-preprocess` on the Suo contigs, producing `*_all_contig_dandelion.tsv` |
 
-Outputs (contig tables, metrics, logs) are archived on Zenodo (data record, doi:10.5281/zenodo.25274520). Raw FASTQs are not archived.
+Outputs (contig tables, metrics, logs) are archived on Zenodo (data record, doi:10.5281/zenodo.25274519). Raw FASTQs are not archived.

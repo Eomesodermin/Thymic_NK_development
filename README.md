@@ -14,7 +14,7 @@ evidence: relic TCR rearrangements read from single-cell VDJ data, and somatic m
 mutations used as a natural lineage barcode. The full write-up, with every analysis, result and
 limit, is in **[`report.md`](report.md)**.
 
-> **Data.** Intermediate Cell Ranger/Dandelion contig tables, the trajectory checkpoint and provenance for Stream A are archived at [doi:10.5281/zenodo.25274520](https://doi.org/10.5281/zenodo.25274520) (concept DOI, always the latest version; v1.1 adds the Stream B intermediates, trajectory object and rendered reports; the code archive is the DOI in the badge above). Raw FASTQs are public at ENA.
+> **Data.** Intermediate Cell Ranger/Dandelion contig tables, the trajectory checkpoint and provenance for Stream A are archived at [doi:10.5281/zenodo.25274519](https://doi.org/10.5281/zenodo.25274519) (concept DOI, always the latest version; v1.1 adds the Stream B intermediates, trajectory object and rendered reports; the code archive is the DOI in the badge above). Raw FASTQs are public at ENA.
 
 ## Hypothesis
 
