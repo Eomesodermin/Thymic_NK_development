@@ -1,0 +1,912 @@
+[
+ {
+  "lane": "FCAImmP7292944",
+  "gex": "FCAImmP7292031",
+  "ena_runs": [
+   "ERR10447239"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447239/FCAImmP7292944_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447239/FCAImmP7292944_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447239/FCAImmP7292944_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7292941",
+  "gex": "FCAImmP7292028",
+  "ena_runs": [
+   "ERR10447236"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447236/FCAImmP7292941_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447236/FCAImmP7292941_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447236/FCAImmP7292941_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7292942",
+  "gex": "FCAImmP7292029",
+  "ena_runs": [
+   "ERR10447237"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447237/FCAImmP7292942_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447237/FCAImmP7292942_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447237/FCAImmP7292942_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7292943",
+  "gex": "FCAImmP7292030",
+  "ena_runs": [
+   "ERR10447238"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447238/FCAImmP7292943_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447238/FCAImmP7292943_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447238/FCAImmP7292943_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7292947",
+  "gex": "FCAImmP7292035",
+  "ena_runs": [
+   "ERR10447242"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447242/FCAImmP7292947_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447242/FCAImmP7292947_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447242/FCAImmP7292947_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7292940",
+  "gex": "FCAImmP7292032",
+  "ena_runs": [
+   "ERR10447235"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447235/FCAImmP7292940_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447235/FCAImmP7292940_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447235/FCAImmP7292940_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7292945",
+  "gex": "FCAImmP7292033",
+  "ena_runs": [
+   "ERR10447240"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447240/FCAImmP7292945_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447240/FCAImmP7292945_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447240/FCAImmP7292945_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7292946",
+  "gex": "FCAImmP7292034",
+  "ena_runs": [
+   "ERR10447241"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447241/FCAImmP7292946_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447241/FCAImmP7292946_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447241/FCAImmP7292946_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607589",
+  "gex": "FCAImmP7316901",
+  "ena_runs": [
+   "ERR10447243"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447243/FCAImmP7607589_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447243/FCAImmP7607589_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447243/FCAImmP7607589_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607590",
+  "gex": "FCAImmP7352196",
+  "ena_runs": [
+   "ERR10447244"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447244/FCAImmP7607590_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447244/FCAImmP7607590_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447244/FCAImmP7607590_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607591",
+  "gex": "FCAImmP7528295",
+  "ena_runs": [
+   "ERR10447245"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447245/FCAImmP7607591_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447245/FCAImmP7607591_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447245/FCAImmP7607591_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607593",
+  "gex": "FCAImmP7528296",
+  "ena_runs": [
+   "ERR10447247"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447247/FCAImmP7607593_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447247/FCAImmP7607593_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447247/FCAImmP7607593_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607592",
+  "gex": "FCAImmP7528294",
+  "ena_runs": [
+   "ERR10447246"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447246/FCAImmP7607592_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447246/FCAImmP7607592_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447246/FCAImmP7607592_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607594",
+  "gex": "FCAImmP7555855",
+  "ena_runs": [
+   "ERR10447248"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": false,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447248/FCAImmP7607594_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447248/FCAImmP7607594_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447248/FCAImmP7607594_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607601",
+  "gex": "FCAImmP7555862",
+  "ena_runs": [
+   "ERR10447255"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447255/FCAImmP7607601_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447255/FCAImmP7607601_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447255/FCAImmP7607601_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607598",
+  "gex": "FCAImmP7555859",
+  "ena_runs": [
+   "ERR10447252"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447252/FCAImmP7607598_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447252/FCAImmP7607598_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447252/FCAImmP7607598_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607595",
+  "gex": "FCAImmP7555856",
+  "ena_runs": [
+   "ERR10447249"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447249/FCAImmP7607595_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447249/FCAImmP7607595_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447249/FCAImmP7607595_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607596",
+  "gex": "FCAImmP7555857",
+  "ena_runs": [
+   "ERR10447250"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447250/FCAImmP7607596_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447250/FCAImmP7607596_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447250/FCAImmP7607596_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607597",
+  "gex": "FCAImmP7555858",
+  "ena_runs": [
+   "ERR10447251"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447251/FCAImmP7607597_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447251/FCAImmP7607597_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447251/FCAImmP7607597_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607599",
+  "gex": "FCAImmP7555860",
+  "ena_runs": [
+   "ERR10447253"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447253/FCAImmP7607599_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447253/FCAImmP7607599_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447253/FCAImmP7607599_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607600",
+  "gex": "FCAImmP7555861",
+  "ena_runs": [
+   "ERR10447254"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447254/FCAImmP7607600_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447254/FCAImmP7607600_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447254/FCAImmP7607600_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607610",
+  "gex": "FCAImmP7579232",
+  "ena_runs": [
+   "ERR10447264"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447264/FCAImmP7607610_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447264/FCAImmP7607610_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447264/FCAImmP7607610_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607611",
+  "gex": "FCAImmP7579233",
+  "ena_runs": [
+   "ERR10447265"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447265/FCAImmP7607611_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447265/FCAImmP7607611_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447265/FCAImmP7607611_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607603",
+  "gex": "FCAImmP7579225",
+  "ena_runs": [
+   "ERR10447257"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447257/FCAImmP7607603_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447257/FCAImmP7607603_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447257/FCAImmP7607603_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607604",
+  "gex": "FCAImmP7579226",
+  "ena_runs": [
+   "ERR10447258"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447258/FCAImmP7607604_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447258/FCAImmP7607604_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447258/FCAImmP7607604_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607605",
+  "gex": "FCAImmP7579227",
+  "ena_runs": [
+   "ERR10447259"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447259/FCAImmP7607605_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447259/FCAImmP7607605_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447259/FCAImmP7607605_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607602",
+  "gex": "FCAImmP7579224",
+  "ena_runs": [
+   "ERR10447256"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447256/FCAImmP7607602_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447256/FCAImmP7607602_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447256/FCAImmP7607602_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607606",
+  "gex": "FCAImmP7579228",
+  "ena_runs": [
+   "ERR10447260"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447260/FCAImmP7607606_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447260/FCAImmP7607606_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447260/FCAImmP7607606_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607607",
+  "gex": "FCAImmP7579229",
+  "ena_runs": [
+   "ERR10447261"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447261/FCAImmP7607607_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447261/FCAImmP7607607_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447261/FCAImmP7607607_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607608",
+  "gex": "FCAImmP7579230",
+  "ena_runs": [
+   "ERR10447262"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447262/FCAImmP7607608_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447262/FCAImmP7607608_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447262/FCAImmP7607608_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7607609",
+  "gex": "FCAImmP7579231",
+  "ena_runs": [
+   "ERR10447263"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447263/FCAImmP7607609_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447263/FCAImmP7607609_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447263/FCAImmP7607609_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812643",
+  "gex": "FCAImmP7803016",
+  "ena_runs": [
+   "ERR10447266"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447266/FCAImmP7812643_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447266/FCAImmP7812643_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447266/FCAImmP7812643_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812644",
+  "gex": "FCAImmP7803017",
+  "ena_runs": [
+   "ERR10447267"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447267/FCAImmP7812644_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447267/FCAImmP7812644_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447267/FCAImmP7812644_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812645",
+  "gex": "FCAImmP7803024",
+  "ena_runs": [
+   "ERR10447268"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447268/FCAImmP7812645_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447268/FCAImmP7812645_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447268/FCAImmP7812645_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812646",
+  "gex": "FCAImmP7803025",
+  "ena_runs": [
+   "ERR10447269"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447269/FCAImmP7812646_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447269/FCAImmP7812646_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447269/FCAImmP7812646_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812653",
+  "gex": "FCAImmP7803028",
+  "ena_runs": [
+   "ERR10447276"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447276/FCAImmP7812653_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447276/FCAImmP7812653_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447276/FCAImmP7812653_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812654",
+  "gex": "FCAImmP7803029",
+  "ena_runs": [
+   "ERR10447277"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447277/FCAImmP7812654_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447277/FCAImmP7812654_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447277/FCAImmP7812654_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812655",
+  "gex": "FCAImmP7803030",
+  "ena_runs": [
+   "ERR10447278"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447278/FCAImmP7812655_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447278/FCAImmP7812655_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447278/FCAImmP7812655_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812656",
+  "gex": "FCAImmP7803034",
+  "ena_runs": [
+   "ERR10447279"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447279/FCAImmP7812656_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447279/FCAImmP7812656_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447279/FCAImmP7812656_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7812657",
+  "gex": "FCAImmP7803035",
+  "ena_runs": [
+   "ERR10447280"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447280/FCAImmP7812657_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447280/FCAImmP7812657_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447280/FCAImmP7812657_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7851882",
+  "gex": "FCAImmP7851890",
+  "ena_runs": [
+   "ERR10447289"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447289/FCAImmP7851882_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447289/FCAImmP7851882_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447289/FCAImmP7851882_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7851883",
+  "gex": "FCAImmP7851891",
+  "ena_runs": [
+   "ERR10447290"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447290/FCAImmP7851883_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447290/FCAImmP7851883_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447290/FCAImmP7851883_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7851884",
+  "gex": "FCAImmP7851892",
+  "ena_runs": [
+   "ERR10447291"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447291/FCAImmP7851884_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447291/FCAImmP7851884_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447291/FCAImmP7851884_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7851885",
+  "gex": "FCAImmP7851893",
+  "ena_runs": [
+   "ERR10447292"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447292/FCAImmP7851885_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447292/FCAImmP7851885_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447292/FCAImmP7851885_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7851886",
+  "gex": "FCAImmP7851894",
+  "ena_runs": [
+   "ERR10447293"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447293/FCAImmP7851886_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447293/FCAImmP7851886_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447293/FCAImmP7851886_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7851887",
+  "gex": "FCAImmP7851895",
+  "ena_runs": [
+   "ERR10447294"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447294/FCAImmP7851887_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447294/FCAImmP7851887_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447294/FCAImmP7851887_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7851888",
+  "gex": "FCAImmP7851896",
+  "ena_runs": [
+   "ERR10447295"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447295/FCAImmP7851888_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447295/FCAImmP7851888_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447295/FCAImmP7851888_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7851889",
+  "gex": "FCAImmP7851897",
+  "ena_runs": [
+   "ERR10447296"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447296/FCAImmP7851889_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447296/FCAImmP7851889_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447296/FCAImmP7851889_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7964494",
+  "gex": "FCAImmP7964502",
+  "ena_runs": [
+   "ERR10447297"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447297/FCAImmP7964494_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447297/FCAImmP7964494_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447297/FCAImmP7964494_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7964497",
+  "gex": "FCAImmP7964506",
+  "ena_runs": [
+   "ERR10447300"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447300/FCAImmP7964497_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447300/FCAImmP7964497_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447300/FCAImmP7964497_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCAImmP7964498",
+  "gex": "FCAImmP7964507",
+  "ena_runs": [
+   "ERR10447301"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447301/FCAImmP7964498_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447301/FCAImmP7964498_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447301/FCAImmP7964498_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCA_gut8090111",
+  "gex": "FCA_gut8015057",
+  "ena_runs": [
+   "ERR10447225"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447225/FCA_gut8090111_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447225/FCA_gut8090111_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447225/FCA_gut8090111_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCA_gut8090112",
+  "gex": "FCA_gut8015058",
+  "ena_runs": [
+   "ERR10447226"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447226/FCA_gut8090112_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447226/FCA_gut8090112_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447226/FCA_gut8090112_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCA_gut8090113",
+  "gex": "FCA_gut8015059",
+  "ena_runs": [
+   "ERR10447227"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447227/FCA_gut8090113_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447227/FCA_gut8090113_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447227/FCA_gut8090113_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCA_gut8090114",
+  "gex": "FCA_gut8015060",
+  "ena_runs": [
+   "ERR10447228"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447228/FCA_gut8090114_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447228/FCA_gut8090114_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447228/FCA_gut8090114_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "FCA_gut8090115",
+  "gex": "FCA_gut8015061",
+  "ena_runs": [
+   "ERR10447229"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447229/FCA_gut8090115_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447229/FCA_gut8090115_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447229/FCA_gut8090115_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157847",
+  "gex": "Human_colon_16S8159182",
+  "ena_runs": [
+   "ERR10447302"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447302/Human_colon_16S8157847_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447302/Human_colon_16S8157847_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447302/Human_colon_16S8157847_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157848",
+  "gex": "Human_colon_16S8159183",
+  "ena_runs": [
+   "ERR10447303"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447303/Human_colon_16S8157848_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447303/Human_colon_16S8157848_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447303/Human_colon_16S8157848_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157849",
+  "gex": "Human_colon_16S8159184",
+  "ena_runs": [
+   "ERR10447304"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447304/Human_colon_16S8157849_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447304/Human_colon_16S8157849_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447304/Human_colon_16S8157849_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157850",
+  "gex": "Human_colon_16S8159185",
+  "ena_runs": [
+   "ERR10447305"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447305/Human_colon_16S8157850_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447305/Human_colon_16S8157850_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447305/Human_colon_16S8157850_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157851",
+  "gex": "Human_colon_16S8159186",
+  "ena_runs": [
+   "ERR10447306"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447306/Human_colon_16S8157851_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447306/Human_colon_16S8157851_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447306/Human_colon_16S8157851_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157852",
+  "gex": "Human_colon_16S8159187",
+  "ena_runs": [
+   "ERR10447307"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447307/Human_colon_16S8157852_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447307/Human_colon_16S8157852_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447307/Human_colon_16S8157852_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157853",
+  "gex": "Human_colon_16S8159188",
+  "ena_runs": [
+   "ERR10447308"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447308/Human_colon_16S8157853_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447308/Human_colon_16S8157853_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447308/Human_colon_16S8157853_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157854",
+  "gex": "Human_colon_16S8159189",
+  "ena_runs": [
+   "ERR10447309"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447309/Human_colon_16S8157854_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447309/Human_colon_16S8157854_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447309/Human_colon_16S8157854_S1_L001_R2_001.fastq.gz"
+  ]
+ },
+ {
+  "lane": "Human_colon_16S8157855",
+  "gex": "Human_colon_16S8159190",
+  "ena_runs": [
+   "ERR10447310"
+  ],
+  "n_fastq": 3,
+  "has_recipe_cells": true,
+  "fastq_uris": [
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447310/Human_colon_16S8157855_S1_L001_I1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447310/Human_colon_16S8157855_S1_L001_R1_001.fastq.gz",
+   "ftp://ftp.sra.ebi.ac.uk/vol1/run/ERR104/ERR10447310/Human_colon_16S8157855_S1_L001_R2_001.fastq.gz"
+  ]
+ }
+]

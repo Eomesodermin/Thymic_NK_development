@@ -33,8 +33,8 @@ The idea was that a subset of NK cells — enriched in CD56^bright — might be 
 
 | # | Question | Stream | Verdict | Confidence |
 |---|----------|--------|---------|:----------:|
-| **Q1** | Do NK cells carry non‑productive/partial TCR rearrangements above background? | TCR | **Yes, but only marginally above the noise floor** — NK non‑productive‑only footprint ≈ 0.4–0.5%, roughly 3–18× below αβ/γδ T cells | moderate |
-| **Q2** | Does a *subset* (CD56^bright) preferentially carry the footprint? | TCR | **No detectable bright‑vs‑dim enrichment** (OR ≈ 0.7–1.2, all p > 0.45) | moderate |
+| **Q1** | Do NK cells carry non‑productive/partial TCR rearrangements above background? | TCR | **Yes, but only marginally above the noise floor** — NK non‑productive‑only footprint ≈ 0.4%, roughly 3–12× below αβ/γδ T cells | moderate |
+| **Q2** | Does a *subset* (CD56^bright) preferentially carry the footprint? | TCR | **No detectable bright‑vs‑dim enrichment** (OR ≈ 0.9–1.3, all p > 0.2) | moderate |
 | **Q3** | Do NK cells develop via a thymic / aborted‑T (DN‑branch) pathway? | TCR + mtDNA | **Reproducible in direction but statistically fragile** — the Dandelion NK‑from‑DN branch replicates qualitatively but is not significant against a permutation null (empirical p = 0.29) and is transcriptome‑adjacent, not TCR‑footprint‑driven | low |
 | **Q2′** | Are CD56^bright and CD56^dim NK one lineage or two? | mtDNA | **Not cleanly two lineages** — bright and dim share somatic‑mtDNA clones as a single mixed lineage predicts; clean segregation is excluded, but the test rests on few informative clones (38 in the marrow arm) | moderate (strongest in the project, but power‑limited) |
 | **Q4** | Are tumor‑infiltrating NK cells clonally restricted? | mtDNA | **Apparent restriction in high‑grade serous ovarian only** (not lung) — but the signal rests on ~2 ovarian patients, so tumor‑type‑dependence is a hypothesis, not an established result | low–moderate |
@@ -105,8 +105,8 @@ Every dataset below was obtained from a public repository. The **paper it came f
 
 | Dataset | Accession | Paper | Method | What it provides | NK content | Role |
 |---------|-----------|-------|--------|------------------|:----------:|------|
-| **Suo developing‑immune atlas** | [E‑MTAB‑11343](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11343) (GEX); [E‑MTAB‑11388](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11388) (αβTCR VDJ, ENA [ERP135310](https://www.ebi.ac.uk/ena/browser/view/PRJEB51634)) | [Suo et al. 2022, *Science*](https://doi.org/10.1126/science.abo0510) | 10x 5′ scRNA + paired scVDJ | Fetal multi‑organ (liver, thymus, BM, spleen, gut); the atlas the Dandelion NK/ILC‑origin claim was built on | 677 thymic NK‑ILC; 70 thymic cells with TRB | Dandelion reproduction (Q3); GEX object = CELLxGENE collection `b1a879f6-5638-48d3-8f64-f6592c1b1561`, 111,706 cells |
-| **Domínguez Condé cross‑tissue atlas** | [PRJEB51634 / E‑MTAB‑11536](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11536) | [Domínguez Condé et al. 2022, *Science*](https://doi.org/10.1126/science.abl5197) | 10x 5′ scRNA + paired VDJ, CellTypist | ~360k cells, 16 tissues, healthy adult; curated NK annotation | 366 NK with contig / 9,142 NK denominator (310 tissue, 33 marrow, 4 blood, **0 thymus**) | Bright‑vs‑dim footprint quantification (Q1/Q2); VDJ re‑aligned (77 runs: 63 αβ + 14 γδ, 220.6 GB) |
+| **Suo developing‑immune atlas** | [E‑MTAB‑11343](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11343) (GEX); [E‑MTAB‑11388](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11388) (αβTCR VDJ, ENA [ERP135310 / PRJEB50691](https://www.ebi.ac.uk/ena/browser/view/PRJEB50691)) | [Suo et al. 2022, *Science*](https://doi.org/10.1126/science.abo0510) | 10x 5′ scRNA + paired scVDJ | Fetal multi‑organ (liver, thymus, BM, spleen, gut); the atlas the Dandelion NK/ILC‑origin claim was built on | 677 thymic NK‑ILC; 70 thymic cells with TRB | Dandelion reproduction (Q3); GEX object = CELLxGENE collection `b1a879f6-5638-48d3-8f64-f6592c1b1561`, 111,706 cells |
+| **Domínguez Condé cross‑tissue atlas** | [PRJEB51634 / E‑MTAB‑11536](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11536) | [Domínguez Condé et al. 2022, *Science*](https://doi.org/10.1126/science.abl5197) | 10x 5′ scRNA + paired VDJ, CellTypist | ~360k cells, 16 tissues, healthy adult; curated NK annotation | 347 unique NK cells with contig / 9,142 NK denominator (310 tissue, 33 marrow, 4 blood, **0 thymus**; corrected 2026-12, see `results/tcr_footprint/README.md`) | Bright‑vs‑dim footprint quantification (Q1/Q2); VDJ re‑aligned (77 runs: 63 αβ + 14 γδ, 220.6 GB) |
 | **Dandelion NMD control** | [E‑MTAB‑12524](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-12524) | [Suo, Tuong et al. 2023, *Nat Biotechnol*](https://doi.org/10.1038/s41587-023-01734-7) | 10x + cycloheximide (NMD block) | Stabilises non‑productive TCR/BCR transcripts — evidence non‑productive contigs are genuine, not artifact | PBMC | Pipeline validation / noise‑floor logic |
 
 ### Stream B — mtDNA lineage tracing
@@ -147,23 +147,23 @@ Quantifying non‑productive TCR contigs in confidently‑annotated NK cells fro
 
 | Cell class | n aligned | any contig % | **non‑productive‑only %** | any‑non‑productive % |
 |------------|----------:|-------------:|--------------------------:|---------------------:|
-| **NK_bright** | 4,071 | 4.10 | **0.393** | 1.351 |
-| **NK_dim** | 5,071 | 3.92 | **0.532** | 1.065 |
-| gdT (γδ T) | 5,524 | 40.10 | 7.223 | 15.550 |
-| CD8_T | 26,416 | 98.07 | 2.873 | 34.010 |
-| CD4_T | 44,900 | 93.83 | 1.826 | 31.180 |
+| **NK_bright** | 4,071 | 3.93 | **0.393** | 1.351 |
+| **NK_dim** | 5,071 | 3.69 | **0.434** | 1.065 |
+| gdT (γδ T) | 5,524 | 36.33 | 4.870 | 14.917 |
+| CD8_T | 26,416 | 91.28 | 1.336 | 33.196 |
+| CD4_T | 44,900 | 92.53 | 1.592 | 31.036 |
 
-NK cells do carry non‑productive‑only rearrangements — but at ~0.4–0.5%, roughly **14–18× below γδ T cells** and **3–7× below αβ T cells**. The signal sits just above what an ambient/dropout floor would produce; it is real but marginal.
+NK cells do carry non‑productive‑only rearrangements — but at ~0.4%, roughly **11–12× below γδ T cells** and **3–4× below αβ T cells**. The signal sits just above what an ambient/dropout floor would produce; it is real but marginal. (All rows were recomputed in 2026-12 with one row per unique cell; the original July table double-counted cells present in both αβ and γδ libraries, which inflated the T-cell rates, e.g. γδ 7.2% → 4.9%, CD8 2.9% → 1.3%. Rates count V-annotated TCR contigs only; see the note on V-less contigs in the results README.)
 
 **Bright vs dim footprint** (the direct Q2 test):
 
 | Metric | bright k/n (%) | dim k/n (%) | OR | p |
 |--------|:---------------:|:------------:|:----:|:----:|
-| Non‑productive‑only (aborted relic) | 12/2762 (0.43%) | 17/2847 (0.60%) | 0.726 | 0.459 |
-| Any non‑productive contig | 39/2762 (1.41%) | 35/2847 (1.23%) | 1.151 | 0.561 |
-| Any TCR contig at all | 120/2762 (4.34%) | 129/2847 (4.53%) | 0.957 | 0.746 |
+| Non‑productive‑only (aborted relic) | 16/4071 (0.39%) | 22/5071 (0.43%) | 0.906 | 0.871 |
+| Any non‑productive contig | 55/4071 (1.35%) | 54/5071 (1.06%) | 1.272 | 0.245 |
+| Any TCR contig at all | 160/4071 (3.93%) | 187/5071 (3.69%) | 1.068 | 0.545 |
 
-**There is no detectable enrichment of the footprint in the CD56^bright subset.** Every comparison is non‑significant (p > 0.45), and the non‑productive‑only odds ratio actually points slightly the *wrong* way (bright < dim). **H2 is not supported by this dataset.**
+**There is no detectable enrichment of the footprint in the CD56^bright subset.** Every comparison is non‑significant (all p > 0.2), and the non‑productive‑only odds ratio is below 1 (bright ≤ dim). *Correction (2026-12):* an earlier version of this table used a superseded library-to-atlas join (denominators 2,762/2,847) and counted cells that appear in both αβ and γδ libraries twice (12/17, 39/35 and 120/129 carriers; p 0.46–0.75); the conclusion is unchanged. **H2 is not supported by this dataset.**
 
 ### 6.3 Q3 result — the Dandelion NK‑from‑DN branch reproduces in direction but is statistically fragile
 
@@ -183,7 +183,7 @@ So the direction reproduces. But a driver dissection asked *what carries the sig
 
 *Decomposing the branch signal: the **real TRBJ‑feature separation contributes +0.023**; a **GEX/transcriptome control contributes −0.057** (i.e. transcriptome structure alone, with VDJ features removed, does not reproduce it in the expected direction); and against a **permutation null (n = 200: mean −0.004, sd 0.039, 95th percentile +0.057)** the observed separation gives an **empirical p = 0.29 — not significant**.*
 
-Two further checks were decisive. A raw‑contig audit found **0 V‑less non‑productive TRB contigs** in the re‑alignment — the specific defining signal the original claim rested on was absent from the re‑derived VDJ. And the branch signal is **transcriptome‑adjacent, not TCR‑footprint‑driven**.
+Two further checks were decisive. A raw‑contig audit initially reported no V‑less non‑productive TRB contigs, but that count used a `chain == 'TRB'` filter, which cannot see V‑less contigs; a later audit of the archived tables found 71,053 non‑productive V‑less TRBJ contigs, present in 6,487 of 7,381 NK/ILC cells with any contig. The defining signal the original claim rested on is therefore in the raw Cell Ranger output and was not carried into the TRBJ feature space used here (see memo §5.3); whether retaining it changes the branch was not tested. And the branch signal is **transcriptome‑adjacent, not TCR‑footprint‑driven**.
 
 **Bottom line for Q3 (TCR stream):** the NK‑from‑DN branch is reproducible in *direction* but statistically fragile and not driven by the TCR footprint itself — the discrepancy with the published claim is most consistent with a pipeline/reference difference (aligner, VDJ reference version) rather than a robust developmental signal. This is a **low‑confidence** result and is presented as such.
 
@@ -311,9 +311,9 @@ NK–Monocyte fold exceeds NK–T fold in **5 of 6 patients** (Wilcoxon p = 0.06
 
 Reading the two streams together against the four questions:
 
-- **Q1 — footprint exists, but the assay can't confidently measure it (moderate):** NK cells do carry non‑productive TCR rearrangements at ~0.4–0.5% (3–18× below T‑cell classes), only marginally above the ambient/dropout floor. The deeper problem is that NMD silences these transcripts, so single‑cell mRNA VDJ measures a deflated floor — the assay is structurally unable to give a confident rate. Real, weak, and under‑measured.
-- **Q2 — subset‑specificity (moderate, negative):** the footprint is **not** enriched in CD56^bright (OR ≈ 0.73–1.15, all p > 0.45). H2 not supported.
-- **Q3 — DN‑branch trajectory (low):** the Dandelion NK‑from‑DN branch reproduces in direction but is not significant against a permutation null (p = 0.29) and is transcriptome‑adjacent, not footprint‑driven. The defining V‑less non‑productive TRB signal was absent from the re‑alignment.
+- **Q1 — footprint exists, but the assay can't confidently measure it (moderate):** NK cells do carry non‑productive TCR rearrangements at ~0.4% (3–12× below T‑cell classes), only marginally above the ambient/dropout floor. The deeper problem is that NMD silences these transcripts, so single‑cell mRNA VDJ measures a deflated floor — the assay is structurally unable to give a confident rate. Real, weak, and under‑measured.
+- **Q2 — subset‑specificity (moderate, negative):** the footprint is **not** enriched in CD56^bright (OR ≈ 0.91–1.27, all p > 0.2). H2 not supported.
+- **Q3 — DN‑branch trajectory (low):** the Dandelion NK‑from‑DN branch reproduces in direction but is not significant against a permutation null (p = 0.29) and is transcriptome‑adjacent, not footprint‑driven. The defining V‑less non‑productive TRB contigs are present in the raw re‑alignment output but were not carried into the trajectory feature space (memo §5.3), so this is not a clean negative; the driver test was not re‑run with them retained.
 - **Q2′ — one lineage vs two (strongest in project, but power‑limited):** bright and dim NK **share mtDNA clones as a single mixed lineage** — *clean* two‑lineage segregation is excluded, replicated across blood/marrow, two chemistries, two label modalities. This is the most robust result, but rests on few informative clones (38 in the marrow arm, 2/4 donors with no power), so read it as **"no evidence for two lineages"** rather than a firm single continuum. Leans against the two‑origin premise without settling it.
 - **Q4 — apparent tumor restriction, ovarian only, thin (low–moderate):** an apparent seeding/restriction signal in HGSC **ovarian** and none in **lung** — but resting on ~2 ovarian patients. Consistent with (and sharpening) Liu, but tumor‑type‑dependence is a hypothesis at this n, not an established result.
 - **Origin (low–moderate):** NK clonally leans **myeloid over T** at the progenitor level (5/6 patients, p ≈ 0.06), but the human clonal‑tracking literature is genuinely split.

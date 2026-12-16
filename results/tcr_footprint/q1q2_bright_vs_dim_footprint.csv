@@ -1,0 +1,4 @@
+metric,bright_k,bright_n,bright_pct,dim_k,dim_n,dim_pct,OR,p
+Non-productive-only footprint (aborted-relic),16,4071,0.39,22,5071,0.43,0.906,0.8705
+Any non-productive contig,55,4071,1.35,54,5071,1.06,1.272,0.2446
+Any TCR contig at all,160,4071,3.93,187,5071,3.69,1.068,0.5453

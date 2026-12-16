@@ -36,3 +36,8 @@ All paths are under `$NK_DATA_DIR` (default `./data`; see `scripts/mtclone/paths
 - `results/dandelion_reproduction/`: tables (`branch_prob_by_celltype.csv`,
   `driver_dissection_summary.csv`) and the memo. Figures are written to `$NK_RESULTS_DIR`
   (default `./results`) and the report copies are in `report_assets/tcr_fig*.png`.
+
+## Manifest location
+`03_build_trajectory.py` reads `$NK_DATA_DIR/dandelion_reproduction/suo_abTCR_vdj_manifest.json`. The manifest is committed here as `suo_abTCR_vdj_manifest.json` (65 entries; the 64 with `has_recipe_cells: true` are the libraries analysed). Copy it to that path before running. `scripts/marvin_jobs/suo_align_batch.json` carries the same lane-to-GEX mapping.
+
+`05_plot_fig5.py` reads `trajectory_percell.h5ad` (395 MB, kept locally, not archived). Its `.obs` table is on Zenodo (`trajectory_percell_obs_and_env_lockfiles.tar.gz`) and the UMAP/embedding needed to redraw the figure is in the archived `trajectory_adata_scvi_nhoods.h5ad` checkpoint.

@@ -32,8 +32,8 @@ cells would also be developmentally distinct lineages.
 
 | Question | Verdict | Confidence |
 |----------|---------|:----------:|
-| Do NK cells carry non-productive TCR rearrangements above background? | Marginally, at about 0.4–0.5%, roughly 3–18× below αβ and γδ T cells | moderate |
-| Is the footprint enriched in CD56^bright NK? | No detectable enrichment (OR ≈ 0.7–1.2, all p > 0.45) | moderate |
+| Do NK cells carry non-productive TCR rearrangements above background? | Marginally, at about 0.4%, roughly 3–12× below αβ and γδ T cells | moderate |
+| Is the footprint enriched in CD56^bright NK? | No detectable enrichment (OR ≈ 0.9–1.3, all p > 0.2) | moderate |
 | Do NK cells follow a thymic (DN-branch) trajectory? | Reproducible in direction but not significant (permutation p = 0.29) | low |
 | **Are CD56^bright and CD56^dim NK two lineages?** | **No clear evidence of two**; clean segregation is excluded, but this rests on about 38 informative clones in marrow | moderate (strongest result) |
 | Are tumour-infiltrating NK cells clonally restricted? | Apparent in high-grade serous ovarian cancer only (not lung), in about 2 patients | low to moderate |

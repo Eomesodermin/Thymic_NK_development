@@ -94,10 +94,20 @@ def harvest(work_dir, harvest_map_path, h5ad_path, out_prefix="q1"):
     percell = percell.merge(atlas[["key", "cell_type", "nk_class"]], on="key", how="left")
 
     # ---- Q1/Q2: footprint rate in bright vs dim NK ----
-    nk = percell[percell.nk_class.isin(["bright", "dim"])].copy()
-    # NOTE: nk here counts only NK cells that carry >=1 TCR contig (the join is
-    # keyed on VDJ barcodes). For a rate you must divide by the full aligned-NK
-    # denominator (atlas NK from the aligned library prefixes), computed below.
+    # One row per UNIQUE atlas cell. Alpha-beta (TCR) and gamma-delta (TCRgd) libraries
+    # of the same sample share an atlas prefix, so a cell can appear in two libraries;
+    # counting rows would double-count it (see results/tcr_footprint/README.md).
+    # Flags are OR-ed across libraries and nonprod_only is recomputed on the merged flags.
+    m = percell[percell.nk_class.isin(["bright", "dim"])]
+    g = m.groupby("key")
+    nk = g.agg(nk_class=("nk_class", "first"), cell_type=("cell_type", "first"),
+               n_libraries=("vdj_lib", "nunique"),
+               vdj_libs=("vdj_lib", lambda x: ";".join(sorted(set(x)))),
+               n_tcr_contigs=("n_tcr_contigs", "sum"),
+               has_productive=("has_productive", "max"),
+               has_nonproductive=("has_nonproductive", "max")).reset_index()
+    nk["nonprod_only"] = nk.has_nonproductive & ~nk.has_productive
+    # Denominator: all atlas NK cells (bright/dim) whose atlas prefix was aligned.
     aligned_prefixes = set(h["atlas_prefix"] for h in hmap)
     atlas_pref = atlas.assign(prefix=atlas.key.str.rsplit("_", n=1).str[0])
     denom = (atlas_pref[atlas_pref.prefix.isin(aligned_prefixes)
@@ -112,9 +122,24 @@ def harvest(work_dir, harvest_map_path, h5ad_path, out_prefix="q1"):
     summ["n_aligned_nk"] = summ.nk_class.map(denom)
     summ["footprint_rate"] = summ.n_nonprod_only / summ.n_aligned_nk
 
+    # Fisher exact tests, bright vs dim (carriers vs non-carriers of each footprint class)
+    from scipy.stats import fisher_exact
+    s_ = summ.set_index("nk_class")
+    tests = []
+    for label, col in [("Non-productive-only footprint (aborted-relic)", "n_nonprod_only"),
+                       ("Any non-productive contig", "n_has_nonprod"),
+                       ("Any TCR contig at all", "n_nk_with_tcr_contig")]:
+        kb, nb = int(s_.loc["bright", col]), int(s_.loc["bright", "n_aligned_nk"])
+        kd, nd = int(s_.loc["dim", col]), int(s_.loc["dim", "n_aligned_nk"])
+        odds, p = fisher_exact([[kb, nb - kb], [kd, nd - kd]])
+        tests.append(dict(metric=label, bright_k=kb, bright_n=nb, bright_pct=round(100 * kb / nb, 2),
+                          dim_k=kd, dim_n=nd, dim_pct=round(100 * kd / nd, 2),
+                          OR=round(odds, 3), p=round(p, 4)))
+
     pd.DataFrame(per_lib_rows).to_csv(f"{out_prefix}_per_library.csv", index=False)
     nk.to_csv(f"{out_prefix}_nk_percell.csv", index=False)
     summ.to_csv(f"{out_prefix}_bright_vs_dim.csv", index=False)
+    pd.DataFrame(tests).to_csv(f"{out_prefix}_q1q2_bright_vs_dim_fisher.csv", index=False)
     return summ, nk, pd.DataFrame(per_lib_rows)
 
 
