@@ -33,7 +33,7 @@ The idea was that a subset of NK cells — enriched in CD56^bright — might be 
 
 | # | Question | Stream | Verdict | Confidence |
 |---|----------|--------|---------|:----------:|
-| **Q1** | Do NK cells carry non‑productive/partial TCR rearrangements above background? | TCR | **Yes, but only marginally above the noise floor** — NK non‑productive‑only footprint ≈ 0.4%, roughly 4–18× below αβ/γδ T cells | moderate |
+| **Q1** | Do NK cells carry non‑productive/partial TCR rearrangements above background? | TCR | **Yes, but only marginally above the noise floor** — NK non‑productive‑only footprint ≈ 0.4%, roughly 3–12× below αβ/γδ T cells | moderate |
 | **Q2** | Does a *subset* (CD56^bright) preferentially carry the footprint? | TCR | **No detectable bright‑vs‑dim enrichment** (OR ≈ 0.9–1.3, all p > 0.2) | moderate |
 | **Q3** | Do NK cells develop via a thymic / aborted‑T (DN‑branch) pathway? | TCR + mtDNA | **Reproducible in direction but statistically fragile** — the Dandelion NK‑from‑DN branch replicates qualitatively but is not significant against a permutation null (empirical p = 0.29) and is transcriptome‑adjacent, not TCR‑footprint‑driven | low |
 | **Q2′** | Are CD56^bright and CD56^dim NK one lineage or two? | mtDNA | **Not cleanly two lineages** — bright and dim share somatic‑mtDNA clones as a single mixed lineage predicts; clean segregation is excluded, but the test rests on few informative clones (38 in the marrow arm) | moderate (strongest in the project, but power‑limited) |
@@ -149,11 +149,11 @@ Quantifying non‑productive TCR contigs in confidently‑annotated NK cells fro
 |------------|----------:|-------------:|--------------------------:|---------------------:|
 | **NK_bright** | 4,071 | 3.93 | **0.393** | 1.351 |
 | **NK_dim** | 5,071 | 3.69 | **0.434** | 1.065 |
-| gdT (γδ T) | 5,524 | 40.10 | 7.223 | 15.550 |
-| CD8_T | 26,416 | 98.07 | 2.873 | 34.010 |
-| CD4_T | 44,900 | 93.83 | 1.826 | 31.180 |
+| gdT (γδ T) | 5,524 | 36.33 | 4.870 | 14.917 |
+| CD8_T | 26,416 | 91.28 | 1.336 | 33.196 |
+| CD4_T | 44,900 | 92.53 | 1.592 | 31.036 |
 
-NK cells do carry non‑productive‑only rearrangements — but at ~0.4%, roughly **17–18× below γδ T cells** and **4–7× below αβ T cells**. (NK rows were recomputed in 2026-12 with one row per unique cell; the T-cell rows come from the original inline code and were not re-checked for the same double-counting, which is small for T cells but unverified.) The signal sits just above what an ambient/dropout floor would produce; it is real but marginal.
+NK cells do carry non‑productive‑only rearrangements — but at ~0.4%, roughly **11–12× below γδ T cells** and **3–4× below αβ T cells**. The signal sits just above what an ambient/dropout floor would produce; it is real but marginal. (All rows were recomputed in 2026-12 with one row per unique cell; the original July table double-counted cells present in both αβ and γδ libraries, which inflated the T-cell rates, e.g. γδ 7.2% → 4.9%, CD8 2.9% → 1.3%. Rates count V-annotated TCR contigs only; see the note on V-less contigs in the results README.)
 
 **Bright vs dim footprint** (the direct Q2 test):
 
@@ -311,7 +311,7 @@ NK–Monocyte fold exceeds NK–T fold in **5 of 6 patients** (Wilcoxon p = 0.06
 
 Reading the two streams together against the four questions:
 
-- **Q1 — footprint exists, but the assay can't confidently measure it (moderate):** NK cells do carry non‑productive TCR rearrangements at ~0.4% (4–18× below T‑cell classes), only marginally above the ambient/dropout floor. The deeper problem is that NMD silences these transcripts, so single‑cell mRNA VDJ measures a deflated floor — the assay is structurally unable to give a confident rate. Real, weak, and under‑measured.
+- **Q1 — footprint exists, but the assay can't confidently measure it (moderate):** NK cells do carry non‑productive TCR rearrangements at ~0.4% (3–12× below T‑cell classes), only marginally above the ambient/dropout floor. The deeper problem is that NMD silences these transcripts, so single‑cell mRNA VDJ measures a deflated floor — the assay is structurally unable to give a confident rate. Real, weak, and under‑measured.
 - **Q2 — subset‑specificity (moderate, negative):** the footprint is **not** enriched in CD56^bright (OR ≈ 0.91–1.27, all p > 0.2). H2 not supported.
 - **Q3 — DN‑branch trajectory (low):** the Dandelion NK‑from‑DN branch reproduces in direction but is not significant against a permutation null (p = 0.29) and is transcriptome‑adjacent, not footprint‑driven. The defining V‑less non‑productive TRB signal was absent from the re‑alignment.
 - **Q2′ — one lineage vs two (strongest in project, but power‑limited):** bright and dim NK **share mtDNA clones as a single mixed lineage** — *clean* two‑lineage segregation is excluded, replicated across blood/marrow, two chemistries, two label modalities. This is the most robust result, but rests on few informative clones (38 in the marrow arm, 2/4 donors with no power), so read it as **"no evidence for two lineages"** rather than a firm single continuum. Leans against the two‑origin premise without settling it.
